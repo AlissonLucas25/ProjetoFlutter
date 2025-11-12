@@ -55,7 +55,7 @@ class _HomeViewState extends State<HomeView> {
     showDialog(
       context: context,
       builder: (_) => AlertDialog(
-        title: const Text('Dupla:'),
+        title: const Text('Grupo:'),
         content: const Text('Alisson Lucas\nJarlis de Souza\nMatheus Henrique'),
         actions: [
           TextButton(
